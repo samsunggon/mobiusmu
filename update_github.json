@@ -1,6 +1,6 @@
 {
-  "versionCode": 856,
+  "versionCode": 857,
   "versionName": "V815.1-mobius-launcher-update",
   "updateUrl": "https://github.com/samsunggon/mobiusmu/releases/download/V815.1/MobiusMU.apk",
-  "changeLog": "• MOBIUS MU - Launcher Update\n• Improved stability\n• Fixed connection issues"
+  "changeLog": "• Party list moved below HIDE and can now be dragged\n• Improved Helper Triple Shot, party healing, buffs, and auto-loot\n• Adjusted Evil Spirit and Twister damage timing\n• Improved item withdrawal from Vault and Extended Vault\n• Corrected Infinity Arrow skill checks\n• Corrected Aida and Aida 2 warp level requirement to 130\n• Daily Rewards temporarily disabled and removed from Settings"
 }
