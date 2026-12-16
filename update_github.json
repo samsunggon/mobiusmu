@@ -1,6 +1,6 @@
 {
-  "versionCode": 857,
+  "versionCode": 858,
   "versionName": "V815.1-mobius-launcher-update",
   "updateUrl": "https://github.com/samsunggon/mobiusmu/releases/download/V815.1/MobiusMU.apk",
-  "changeLog": "• Party list moved below HIDE and can now be dragged\n• Improved Helper Triple Shot, party healing, buffs, and auto-loot\n• Adjusted Evil Spirit and Twister damage timing\n• Improved item withdrawal from Vault and Extended Vault\n• Corrected Infinity Arrow skill checks\n• Corrected Aida and Aida 2 warp level requirement to 130\n• Daily Rewards temporarily disabled and removed from Settings"
+  "changeLog": "• Fixed skill damage, Helper combos, and offline looting\n• Updated Royale Rumble and Golden Invasion\n• Increased mob spawns and corrected map requirements\n• Improved item tap handling and descriptions\n• Kept HUD visible with Inventory/Character open\n• Fixed Lorencia ring PK and Lost Tower targeting\n• DL points increased to +7\n• Rebirth: 260M | PK Clear: 3M\n• Updated Caren, XShop, reward boxes, and JOL rates"
 }
