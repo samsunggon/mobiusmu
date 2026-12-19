@@ -1,6 +1,6 @@
 {
-  "versionCode": 858,
+  "versionCode": 861,
   "versionName": "V815.1-mobius-launcher-update",
   "updateUrl": "https://github.com/samsunggon/mobiusmu/releases/download/V815.1/MobiusMU.apk",
-  "changeLog": "• Fixed skill damage, Helper combos, and offline looting\n• Updated Royale Rumble and Golden Invasion\n• Increased mob spawns and corrected map requirements\n• Improved item tap handling and descriptions\n• Kept HUD visible with Inventory/Character open\n• Fixed Lorencia ring PK and Lost Tower targeting\n• DL points increased to +7\n• Rebirth: 260M | PK Clear: 3M\n• Updated Caren, XShop, reward boxes, and JOL rates"
+  "changeLog": "• Improved connection handling during map transfers and AFK sessions\n• Updated Helper loot priority and BK combo sequencing\n• BK and MG attack speed increased by 10%\n• Server balance: DL damage +10%; MG normal attacks and skills -20% in PvE/PvP\n• Updated same-guild PvP targeting and damage checks; safe-zone and event protections retained\n• Reordered XShop: Panda, Seal, Chaos Card, Chaos Card +1, 150M Zen, Dark Horse Spirit, Raven Spirit, Lucky\n• Added XShop 150M Zen for 500 WC with a money-cap check\n• Added filtering safeguards for non-excellent BOK accessories\n• Fixed app data growing to ~2 GB after updates\n• DL points increased to +7\n• Increased mob spawns and corrected map requirements\n• Updated single-tap item handling to prevent duplicate actions\n• Adjusted item descriptions and kept HUD visible with Inventory/Character open\n• Updated Royale Rumble and Golden Invasion\n• Fixed Lorencia ring PK and Lost Tower targeting\n• Rebirth: 260M | PK Clear: 3M\n• Updated Caren, reward boxes, and JOL rates"
 }
