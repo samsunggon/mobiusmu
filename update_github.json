@@ -2,5 +2,5 @@
   "versionCode": 865,
   "versionName": "V865-mobius-launcher-update",
   "updateUrl": "https://github.com/samsunggon/mobiusmu/releases/download/V815.1/MobiusMU.apk",
-  "changeLog": "• Helper: Fixed Elf stuck and back-and-forth movement by syncing world and grid positions before skill range checks.\n• Helper: Added return-to-origin hysteresis, prompt idle return from spot edges, and bow-range basic attack fallback.\n• Helper: Fixed Auto-Heal cooldown/yield and SkillDelay double-check that blocked Elf attacks.\n• Helper: Fixed loot pickup loop, walk timeout, and sliding/teleporting during item pickup.\n• Launcher: Reuse verified local thin asset packs across APK updates without re-downloading."
+  "changeLog": "V865• Helper: Fixed Elf stuck and back-and-forth movement by syncing world and grid positions before skill range checks.\n• Helper: Added return-to-origin hysteresis, prompt idle return from spot edges, and bow-range basic attack fallback.\n• Helper: Fixed Auto-Heal cooldown/yield and SkillDelay double-check that blocked Elf attacks.\n• Helper: Fixed loot pickup loop, walk timeout, and sliding/teleporting during item pickup.\n• Launcher: Reuse verified local thin asset packs across APK updates without re-downloading."
 }
