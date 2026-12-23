@@ -1,6 +1,6 @@
 {
-  "versionCode": 866,
-  "versionName": "V866-mobius-launcher-update",
+  "versionCode": 867,
+  "versionName": "V867-mobius-launcher-update",
   "updateUrl": "https://github.com/samsunggon/mobiusmu/releases/download/V815.1/MobiusMU.apk",
-  "changeLog": "V866• Helper: Fixed character teleporting/jumping and sliding when picking up nearby Zen and items.\n• Helper: Fixed Elf range desync and stuck targeting after looting or moving."
+  "changeLog": "V867 - FIX RESOURCE NOT FOUND\n• Launcher: Fixed thin asset pack download URL case (HTTP 404) for fresh installs.\n• Helper: Fixed character teleporting/jumping and sliding when picking up nearby Zen and items.\n• Helper: Fixed Elf range desync and stuck targeting after looting or moving."
 }
